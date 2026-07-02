@@ -1,1 +1,1 @@
-# Sassys-diamond-ai
+# Sassy's Diamond AI
